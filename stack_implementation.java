@@ -1,3 +1,4 @@
+// implementation of stack using array
 public class stack_implementation{
     int stack[] = new int[5];
     int top = -1;
